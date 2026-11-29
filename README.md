@@ -18,5 +18,6 @@ Guide how to install it:
 - In Opera, open `opera://extensions/`
 - Enable `Developer Mode` at the right corner of the list of installed extension
 - This shows you option `Load unpacked`, click it
-- Find the folder, click once on it and confirm it by `Select folder`
+- Find the folder `no-ai-overview-opera-gx-fix-main`, double click and go inside of it
+- Then click once on the folder `no-ai-overview-opera-gx-fix-main` and confirm it by `Select folder`
 - The extension should be now loaded to Opera. Try to google something, results should be without any Google AI Overview :)
