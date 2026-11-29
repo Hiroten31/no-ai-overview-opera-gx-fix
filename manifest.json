@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Google Search Without AI",
+  "version": "1.0.0",
+  "description": "Adds tbs=1 to Google search navigations using webNavigation and tabs.update.",
+  "permissions": [
+    "webNavigation",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
